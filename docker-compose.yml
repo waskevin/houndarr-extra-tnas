@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/av1155/houndarr@sha256:7cc39608c658dc140a11d0e154ba446e4da52550dc7d323db5af746ba4617003
+    ports:
+      - "8877"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
